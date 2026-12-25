@@ -1,3 +1,4 @@
+```html
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=nightfury0x01">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=nightfury0x01&mode=light&v=2026-11-11" />
@@ -139,4 +140,4 @@ Currently exploring:
 </p>
 
 <sub>Commit Metro · Every line is a language, every stop a project · Made with <a href="https://www.gitskins.com/github-profile-readme-generator">GitSkins</a></sub>
-
+```
