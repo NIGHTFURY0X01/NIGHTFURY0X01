@@ -118,16 +118,4 @@ Mindset    : Learn by building and breaking.
 
 **CS50x — Introduction to Computer Science**
 
----
-
-<div align="center">
-
-### `ACCESS GRANTED`
-
-**BUILD. ANALYZE. EXPLOIT. SECURE.**
-
-<sub>Always learning. Always testing.</sub>
-
-</div>
-
 
