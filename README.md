@@ -64,9 +64,4 @@
   <img src="https://img.shields.io/badge/CS50x-Harvard_University-8B0000?style=for-the-badge&logo=harvard&logoColor=white"/>
 </a>
 
----
 
-<p align="center">
-  <i>Understand the System. Master the Network. Secure the Infrastructure.</i>
-</p>
-```
