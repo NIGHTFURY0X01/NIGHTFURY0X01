@@ -1,121 +1,92 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=nightfury0x01"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=nightfury0x01&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-map?username=nightfury0x01&mode=dark&v=2026-11-11" width="100%" alt="Arash Rostami's repositories as a metro map, one line per language" />
 <div align="center">
 
-# ARASH ROSTAMI
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1b2a4a,100:00d084&height=180&section=header&text=ARASH%20ROSTAMI&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Networking%20%C2%B7%20Cybersecurity%20%C2%B7%20Linux&descAlignY=58&descSize=16" width="100%" alt="Arash Rostami — Networking, Cybersecurity, Linux" />
 
-### `root@arash:~# whoami`
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=900&color=00D084&center=true&vCenter=true&width=620&lines=root%40arash%3A~%23+whoami;Understand+systems.+Explore+vulnerabilities.;Build+secure+infrastructure." alt="root@arash:~# whoami — Understand systems. Explore vulnerabilities. Build secure infrastructure." />
 
-**Cybersecurity Engineer in Progress | Networking | Linux**
+<br/>
 
-*Understand systems. Explore vulnerabilities. Build secure infrastructure.*
+<img src="https://img.shields.io/badge/CompTIA_Network%2B-Completed-00D084?style=for-the-badge&labelColor=111827" alt="CompTIA Network+ completed" />
+<img src="https://img.shields.io/badge/MCSA%2FWindows_Server-In_Progress-FFB454?style=for-the-badge&labelColor=111827" alt="MCSA / Windows Server in progress" />
+<img src="https://img.shields.io/badge/Open_to-IT_Support_%2F_Help_Desk-9B72CF?style=for-the-badge&labelColor=111827" alt="Open to IT Support / Help Desk roles" />
 
-<img src="https://img.shields.io/badge/FOCUS-NETWORK_SECURITY-00D084?style=for-the-badge&labelColor=111827"/>
-<img src="https://img.shields.io/badge/ENVIRONMENT-LINUX-00D084?style=for-the-badge&labelColor=111827"/>
-<img src="https://img.shields.io/badge/INTEREST-RED_TEAM-9B72CF?style=for-the-badge&labelColor=111827"/>
+<br/><br/>
+
+📍 **Karaj / West Tehran, Iran** · Computer Science Student
 
 </div>
 
 ---
 
-## `01` — SYSTEM PROFILE
+## 🧭 About
 
-```bash
-$ cat about.txt
-
-Name       : Arash Rostami
-Role       : Computer Science Student
-Interests  : Cybersecurity & Network Engineering
-Focus      : Linux | Networking | Windows Server
-Direction  : Red Team & Penetration Testing
-Mindset    : Learn by building and breaking.
-```
-
-## `02` — TECHNICAL ARSENAL
-
-**NETWORKING & INFRASTRUCTURE**
-
-<p>
-<img src="https://img.shields.io/badge/TCP%2FIP-0078D4?style=flat-square"/>
-<img src="https://img.shields.io/badge/DNS-4285F4?style=flat-square"/>
-<img src="https://img.shields.io/badge/DHCP-0078D4?style=flat-square"/>
-<img src="https://img.shields.io/badge/VLAN-1565C0?style=flat-square"/>
-<img src="https://img.shields.io/badge/Routing_&_Switching-0076A8?style=flat-square"/>
-</p>
-
-**LINUX & SYSTEM ADMINISTRATION**
-
-<p>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux"/>
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker"/>
-</p>
-
-**WINDOWS SERVER & SYSTEMS**
-
-<p>
-<img src="https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows"/>
-<img src="https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square"/>
-<img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell"/>
-<img src="https://img.shields.io/badge/GPO-005A9C?style=flat-square"/>
-</p>
-
-**SECURITY & PENETRATION TESTING**
-
-<p>
-<img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square"/>
-<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite"/>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark"/>
-<img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square"/>
-<img src="https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp"/>
-</p>
-
-**PROGRAMMING & AUTOMATION**
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Shell_Scripting-4EAA25?style=flat-square&logo=gnubash"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git"/>
-</p>
-
----
-
-## `03` — CURRENT OPERATIONS
+I'm a Computer Science student building my way into cybersecurity through IT infrastructure. My path is deliberate:
 
 ```text
-[ IN PROGRESS ]
-
-├── MCSA & Windows Server Administration
-├── Linux System Administration
-├── Active Directory & Group Policy
-├── Network Engineering
-├── Python & Shell Automation
-└── Network Security & Penetration Testing
+IT Support  →  System & Network Administration  →  Cybersecurity  →  Penetration Testing / Red Team
 ```
 
-## `04` — PRACTICE & OPERATIONS
+I learn by building and breaking things in labs — configuring real services, hitting real errors, and troubleshooting them to the root cause.
 
-<p align="left">
-<a href="https://tryhackme.com/p/NIGHTFURY">
-<img src="https://img.shields.io/badge/TryHackMe-NIGHTFURY-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/>
-</a>
-<a href="https://hackerone.com/nightfury01">
-<img src="https://img.shields.io/badge/HackerOne-NIGHTFURY01-494649?style=for-the-badge&logo=hackerone&logoColor=white"/>
-</a>
-</p>
-
-`CTF` · `Security Labs` · `Network Labs` · `Web Security` · `Vulnerability Research`
+- ✅ **CompTIA Network+** — completed
+- 🔄 **MCSA / Windows Server** — in progress, with a hands-on Active Directory lab (domain controllers, DNS, Group Policy, replication troubleshooting)
+- 🎓 **CS50x** — Harvard University ([certificate](https://cs50.harvard.edu/certificates/709339d6-d024-4e8b-b0d5-b775a77a5d9c))
+- 🎯 Currently focused on **Web/API security** and bug bounty fundamentals (PortSwigger, Burp Suite)
 
 ---
 
-## `05` — CERTIFICATION
+## 🚀 Featured Projects
 
-<a href="https://cs50.harvard.edu/certificates/709339d6-d024-4e8b-b0d5-b775a77a5d9c">
-<img src="https://img.shields.io/badge/CS50x-Harvard_University-8B0000?style=for-the-badge&logo=harvard&logoColor=white"/>
-</a>
+| Project | What it is | Stack |
+|---|---|---|
+| **[🪤 ShadowTrap](https://github.com/NIGHTFURY0X01/ShadowTrap)** | Modular HTTP/SSH honeypot & attack-intelligence platform with live dashboard | Python · FastAPI · Docker |
+| **[📡 PacketFlow](https://github.com/NIGHTFURY0X01/PacketFlow)** | Network diagnostics CLI — interfaces, routing, DNS health, latency & packet loss | Python · Rich |
+| **[💉 ssti-ctf](https://github.com/NIGHTFURY0X01/ssti-ctf)** | Dockerized Server-Side Template Injection CTF challenge built for teaching | Python · Jinja · Docker |
+| **[🩺 OpsDoctor](https://github.com/NIGHTFURY0X01/OpsDoctor)** | System auditor for Linux/macOS — system, network & security checks with reports | Bash |
+| **[🗺️ nmap-zero-to-hero](https://github.com/NIGHTFURY0X01/nmap-zero-to-hero)** | Practical Nmap guide for reconnaissance & Red Team workflows | Guide · Recon |
+| **[🚩 tryhackme-writeups](https://github.com/NIGHTFURY0X01/tryhackme-writeups)** | Structured CTF writeups: enumeration → initial access → privilege escalation | CTF · Writeups |
 
-**CS50x — Introduction to Computer Science**
+---
 
+## 🛠️ Skills
 
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=linux,kali,bash,python,docker,git,github,windows,postgres,fastapi&theme=dark" alt="Linux, Kali, Bash, Python, Docker, Git, GitHub, Windows, PostgreSQL, FastAPI" />
+
+</div>
+
+<br/>
+
+**🌐 Networking & Infrastructure** — TCP/IP · DNS · DHCP · VLAN · Routing & Switching fundamentals · Network troubleshooting
+
+**🪟 Windows Server & Active Directory** — Domain Controller · Additional DC / RODC · OU & user management · Group Policy · Fine-Grained Password Policies · Replication & RPC troubleshooting
+
+**🐧 Linux & Systems** — Linux administration · Bash · Docker · VMware · macOS
+
+**🛡️ Security** — Nmap · Burp Suite · Wireshark · OWASP Top 10 · Web application security (SQLi, XSS, SSTI)
+
+**💻 Programming & Automation** — Python · Shell scripting · Git/GitHub · FastAPI · PostgreSQL
+
+---
+
+## 🎯 Practice
+
+<div align="center">
+
+<a href="https://tryhackme.com/p/NIGHTFURY"><img src="https://img.shields.io/badge/TryHackMe-NIGHTFURY-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe profile" /></a>
+<a href="https://hackerone.com/nightfury01"><img src="https://img.shields.io/badge/HackerOne-NIGHTFURY01-494649?style=for-the-badge&logo=hackerone&logoColor=white" alt="HackerOne profile" /></a>
+<img src="https://img.shields.io/badge/PortSwigger-Web_Security_Academy-FF6633?style=for-the-badge&labelColor=111827" alt="PortSwigger Web Security Academy" />
+<img src="https://img.shields.io/badge/OverTheWire-Bandit-00D084?style=for-the-badge&labelColor=111827" alt="OverTheWire Bandit" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+*Learn by building. Learn by breaking. Document everything.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d084,50:1b2a4a,100:0d1117&height=90&section=footer" width="100%" alt="" />
+
+</div>
